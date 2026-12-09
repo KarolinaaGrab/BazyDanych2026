@@ -32,4 +32,4 @@
     * następnie ostatnich 4 znaków nazwiska (wielkimi literami),
     * na koniec suma długości imienia i nazwiska (liczba znaków).
 
-Hasło powinno wyglądać np tak abcWXYZ7, gdzie abc to trzy pierwsze litery imienia małymi literami, WXYZ to ostatnie cztery litery nazwiska wielkimi literami, a 7 to suma długości imienia i nazwy jego ulicy.
+Hasło powinno wyglądać np tak abcWXYZ7, gdzie abc to trzy pierwsze litery imienia małymi literami, WXYZ to ostatnie cztery litery nazwiska wielkimi literami, a 7 to suma długości imienia i nazwiska.
